@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "吉他方法论"
+title: "练琴方法"
 tags: music
 ---
 
