@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "羽毛球"
+title: "球"
 tags: music
 ---
 
